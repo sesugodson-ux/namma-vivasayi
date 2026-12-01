@@ -19,7 +19,7 @@ export default function WelcomePage() {
               {t('startupBadge', 'Direct Farm Marketplace')}
             </p>
             <h1 className="text-2xl font-extrabold tracking-tight mt-1 relative z-10">
-              {t('startupTitle', 'Welcome to No.1 SAi')}
+              {t('startupTitle', 'Welcome to Namma Vivasayi')}
             </h1>
             <p className="text-xs text-emerald-100 mt-1.5 leading-relaxed relative z-10">
               {t('startupSubtitle', 'Select how you want to enter the app')}

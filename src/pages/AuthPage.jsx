@@ -189,7 +189,7 @@ export default function AuthPage() {
                           setSignInEmail(e.target.value);
                           setError('');
                         }}
-                        placeholder={isFarmer ? 'murugan@sai.market' : 'customer@sai.market'}
+                        placeholder={isFarmer ? 'murugan@nammavivasayi.in' : 'customer@nammavivasayi.in'}
                         className="input pl-10"
                       />
                     </div>

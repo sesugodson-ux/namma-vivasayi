@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { CROPS, FARMERS, ORDERS, resolveCropImage } from '../data/mockData';
 
-const STORAGE_KEY = 'sai-marketplace-app-v3';
-const SESSION_KEY = 'sai-session-v1';
+const STORAGE_KEY = 'namma-vivasayi-app-v1';
+const SESSION_KEY = 'namma-vivasayi-session-v1';
 export const ADMIN_PASSCODE = '969801';
 
 const AppStateContext = createContext(null);
@@ -56,7 +56,7 @@ function createDefaultData() {
   const farmers = Object.values(FARMERS).map((farmer, index) => ({
     ...farmer,
     role: 'farmer',
-    email: index === 0 ? 'murugan@sai.market' : `${farmer.id}@sai.market`,
+    email: index === 0 ? 'murugan@nammavivasayi.in' : `${farmer.id}@nammavivasayi.in`,
     village: farmer.village || farmer.district,
     pattaNumber: farmer.pattaNumber || `DEMO-${farmer.id.toUpperCase()}-PATTA`,
     farmerCode: farmer.farmerCode || `UZ-${farmer.id.toUpperCase()}-100${index}`,
@@ -66,7 +66,7 @@ function createDefaultData() {
     ...farmers,
     {
       id: 'demo-customer',
-      email: 'customer@sai.market',
+      email: 'customer@nammavivasayi.in',
       role: 'customer',
       name: 'Priya Sundaram',
       address: '12 Market Road, Adyar, Chennai, Tamil Nadu 600020',
@@ -119,7 +119,7 @@ function readPersistedData() {
       : defaults.orders;
     return { users, products, orders };
   } catch (error) {
-    console.error('Failed to restore SAi app data from localStorage:', error);
+    console.error('Failed to restore Namma Vivasayi app data from localStorage:', error);
     return defaults;
   }
 }
@@ -163,7 +163,7 @@ export function AppStateProvider({ children }) {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
     } catch (error) {
-      console.error('Failed to persist SAi app data:', error);
+      console.error('Failed to persist Namma Vivasayi app data:', error);
     }
   }, [data]);
 

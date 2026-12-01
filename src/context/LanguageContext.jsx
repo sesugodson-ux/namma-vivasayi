@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 
 export const translations = {
   en: {
-    brandName: 'No.1 SAi',
+    brandName: 'Namma Vivasayi',
     tagline: 'Direct Farm-to-Consumer App',
     switchLanguage: 'Switch language',
     logout: 'Switch Role / Logout',
@@ -11,7 +11,7 @@ export const translations = {
 
     // Startup Role Modal
     startupBadge: 'Direct Farm Marketplace',
-    startupTitle: 'Welcome to No.1 SAi',
+    startupTitle: 'Welcome to Namma Vivasayi',
     startupSubtitle: 'Select how you want to enter the app',
     roleFarmer: 'Farmer',
     roleFarmerSub: 'List crops, set fair prices & manage orders',
@@ -78,6 +78,8 @@ export const translations = {
     quickCheckOrdersSub: 'Track approvals and mark orders ready',
     addCropTitle: 'Submit Crop Listing',
     addCropSubtitle: 'Set your own harvest price directly',
+    basicCropInfo: 'Basic Crop Info',
+    farmingDetailsTitle: 'Farming Dates, Pricing & Stock',
     cropName: 'Crop Name',
     cropNamePlaceholder: 'e.g., Ponni Rice, Small Onions, Banana',
     cropCategory: 'Category',
@@ -177,7 +179,7 @@ export const translations = {
     statusCompleted: 'Completed',
   },
   ta: {
-    brandName: 'நம்பர் 1 சாய்',
+    brandName: 'நம்ம விவசாயி',
     tagline: 'விவசாயி - வாடிக்கையாளர் நேரடி செயலி',
     switchLanguage: 'மொழியை மாற்று',
     logout: 'பங்கு மாற்று / வெளியேறு',
@@ -186,7 +188,7 @@ export const translations = {
 
     // Startup Role Modal
     startupBadge: 'நேரடி விவசாய சந்தை',
-    startupTitle: 'நம்பர் 1 சாய்க்கு வரவேற்கிறோம்',
+    startupTitle: 'நம்ம விவசாயிக்கு வரவேற்கிறோம்',
     startupSubtitle: 'செயலியில் நுழைய உங்கள் பங்கைத் தேர்ந்தெடுக்கவும்',
     roleFarmer: 'விவசாயி',
     roleFarmerSub: 'பயிர்களைப் பட்டியலிட்டு விலை நிர்ணயம் செய்யுங்கள்',
@@ -253,6 +255,8 @@ export const translations = {
     quickCheckOrdersSub: 'ஒப்புதல் மற்றும் ஆர்டர் தயாரிப்பைப் பாருங்கள்',
     addCropTitle: 'பயிர் விவரங்களைச் சமர்ப்பிக்கவும்',
     addCropSubtitle: 'கிலோ விலையை நீங்களே நேரடியாக நிர்ணயிக்கவும்',
+    basicCropInfo: 'அடிப்படை பயிர் விவரம்',
+    farmingDetailsTitle: 'சாகுபடி தேதிகள், விலை & இருப்பு',
     cropName: 'பயிர் பெயர்',
     cropNamePlaceholder: 'எ.கா: பொன்னி அரிசி, சின்ன வெங்காயம்',
     cropCategory: 'பயிர் வகை',

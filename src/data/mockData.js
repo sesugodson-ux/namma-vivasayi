@@ -307,7 +307,7 @@ export const ORDERS = [
     status: 'delivered',
     farmerId: 'f3',
     customerId: 'demo-customer',
-    customerEmail: 'customer@sai.market',
+    customerEmail: 'customer@nammavivasayi.in',
     customerName: 'Demo Customer',
     customerAddress: '12 Market Road, Chennai, Tamil Nadu, 600001',
     date: '2026-11-20',
